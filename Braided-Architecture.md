@@ -11,3 +11,10 @@
 ## Domain Logic
 
 ## Prefabs and Capabilities
+
+## Braids
+
+* Domain
+* Features
+* Prefabs
+* Capabilities
