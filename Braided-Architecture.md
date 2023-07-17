@@ -8,7 +8,7 @@
 
 # Key Advantages
 
-The Braided Architecture 
+The Braided Architecture allows an application to be structured into reusable building blocks that can be utilized across multiple unrelated apps. The blocks are either generated based on configuration or are implemented as universal packages. The blocks can be combined easily akin to a building kit. The architecture reduces the amount of programming required for common features when developing an app.
 
 # Milestones
 
