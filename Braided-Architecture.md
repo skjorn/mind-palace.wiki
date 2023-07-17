@@ -26,9 +26,30 @@ The Braided Architecture allows an application to be structured into reusable bu
 
 ## Application Examined
 
+TODO…
+
+* UI
+* Logic
+  * Domain logic
+  * Prefabs (a.k.a. universal application logic)
+  * Custom application logic
+  * Capabilities
+
 ## Domain Logic
 
+TODO…
+
+Essentially a domain model and pure reducers that output either a new state of the model or a sequence of changes to the model.
+
 ## Prefabs and Capabilities
+
+TODO…
+
+Prefabs are user features adapted for reuse in a different app. They make sense from the user perspective. They usually represent a flow or an operation in the app. Examples: Authentication, payment, notifications, list with search and detail, etc.
+
+TODO: Prefabs are logic blocks. Is providing some UI along also allowed?
+
+Capabilities provide a specific functionality used by programmers as tools to implement user features. Examples: Persistence, networking, file I/O, networking through REST API, data synchronisation strategy, camera, logging, analytics, feature flags, etc.
 
 ## Braids
 
