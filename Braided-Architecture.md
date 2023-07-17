@@ -1,5 +1,9 @@
 # Why
 
+Many commonplace problems have been already solved many times over. They deserve a universal solution. But these are often possible only under certain circumstances, in an environment that establishes certain constraints. Such an environment will not accommodate all possible use cases, but it can be made to fit a majority of applications. In such environment we could apply a concept of [emergence](https://en.wikipedia.org/wiki/Emergence) and shift from thinking about lower level functions like data synchronisation or persistence to user features like creating a purchase order or sending a message to a friend, implementing only custom logic unique to the app. To establish the environment, we need an architecture.
+
+The Braided Architecture will cut down the development time on features that have been developed once, by generating the code or reusing universal components. It will also aspire to enable cross-platform implementation of logic while keeping the applications native and leveraging the newest system capabilities.
+
 # Goal
 
 1. Have a clearly outlined architecture.
