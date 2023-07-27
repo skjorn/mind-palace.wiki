@@ -8,3 +8,4 @@ The app can be used for example for:
 * Skill training records
 * Curated lists of recommendations
 * Knowledge adoption tracker (gradually learning about dog breeds, for example, going more in depth over time)
+* Contact book
