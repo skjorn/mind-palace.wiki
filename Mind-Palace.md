@@ -24,6 +24,8 @@ For now I'm focusing on:
 * sharing lists with anyone conveniently
 * social networking potential
 
+[[What can it be used for?]]
+
 # Milestones
 
 1. Define scope of the first MVP
