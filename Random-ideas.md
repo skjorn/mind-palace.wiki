@@ -1,2 +1,3 @@
 * Streamline gathering and describing requirements, evaluate different approaches (use-cases, user stories, goals, value maps, features, DDD, BDD, existing domain processes vs. ideation vs. discovery via data or prototyping)
+  * Understand problem > Propose solution > Assess technical feasibility > Verify value > Input for technical implementation
 * Feature mapping - interactive visualisation of system features
