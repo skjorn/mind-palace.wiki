@@ -1,0 +1,2 @@
+* Streamline gathering and describing requirements, evaluate different approaches (use-cases, user stories, goals, value maps, features, DDD, BDD, existing domain processes vs. ideation vs. discovery via data or prototyping)
+* Feature mapping - interactive visualisation of system features
