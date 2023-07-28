@@ -46,9 +46,17 @@
 
 # 7. Share lists
 
-TODO: share read-only via web, filter displayed fields, filter items
+* 7.1) As an author, I want to share my read-only list via a web link.
+* 7.2) As an author, I want to control which items are displayed on a shared list via state filter described in #4.1.
+* 7.3) As an author, I want to control which properties are displayed for items on a shared list.
+* 7.4) As an author, I want to revoke my web link to my shared list.
+* 7.5) As an author, I want to see my currently shared lists to have an overview.
+* 7.6) As an observer, I want to see a read-only list shared with me via a web link on any platform in a web browser.
 
 # 8. Analytics
 
+* 8.1) As the app owner, I want to see how features are used by users and collect statistics, without gathering any personal data.
+* 8.2) As a user, I want to be aware of what data is being collected about me.
+* 8.3) As a user, I want to opt out at any time from behavior tracking and collection of statistics and have an option to opt in again.
 
 TODO: Workflows, item collection methods, integration
