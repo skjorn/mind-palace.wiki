@@ -29,11 +29,20 @@
 
 # 4. Working with lists
 
-TODO: filter, search, sort
+* 4.1) As an author, I want to filter list items on a logical combination of the states of their enumeration fields to hide items that do not meet criteria. I want to select states I want to see and combine different enumeration fields using AND, OR, and grouping, e.g. progress in “Not Started”, “Abandoned” AND (popular = “popular” OR fun = “fun”).
+* 4.2) As an author, if I change state that would cause an item to disappear because of a current filter, I want the item to stay visible for a while and indicate it will go away, so I have a cool-down period to revert my changes.
+* 4.3) As an author, I want to search text across all fields of:
+  * a. Currently filtered (visible) items on my list,
+  * b. All items on my list.
+* 4.4) As an author, I want to sort items on my list based on selected fields, in a selected order.
 
 # 5. Synchronize across devices
 
+* 5.1) As an author, I want to synchronize my data across all devices, on which I have the app installed.
+
 # 6. Export data
+
+* 6.1) As an author, I want to export all my lists with their definitions into common data formats: CSV, Excel, Numbers, JSON
 
 # 7. Share lists
 
