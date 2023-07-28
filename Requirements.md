@@ -58,5 +58,6 @@
 * 8.1) As the app owner, I want to see how features are used by users and collect statistics, without gathering any personal data.
 * 8.2) As a user, I want to be aware of what data is being collected about me.
 * 8.3) As a user, I want to opt out at any time from behavior tracking and collection of statistics and have an option to opt in again.
+* 8.4) As the app developer, I want to see errors that happen in production to identify them without user feedback and possibly fix them.
 
 TODO: Workflows, item collection methods, integration
