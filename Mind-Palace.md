@@ -28,5 +28,5 @@ For now I'm focusing on:
 
 # Milestones
 
-1. Define scope of the first MVP
+1. ☑️ Define scope of the first MVP
 1. Investigate similar apps on iOS
