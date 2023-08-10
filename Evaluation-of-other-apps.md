@@ -15,7 +15,7 @@
 | 2 | **Collections: Archive it all** | ❌ | ❌ | ❌ | ❌ | ❌ | 🌗 Generally simple, but requires a picture for every item, unclear. Doesn’t offer much functionality. |
 | 3 | **MyStuff2 Pro** | 🌗 Predefined types of items. Can’t customize ad lib. | ❌ | 🌗 Bar code | ✅ | ❌ | ❌ |
 | 4 | **easyAsPieDB Database** | ✅ | ❌ | ❌ | ✅ | ❌ | ❌ |
-| 5 | **My Book Database & Collection** |  |  |  |  |  |  |
+| 5 | **My Book Tracker & Reading Log** |  |  |  |  |  | ✅ |
 | 6 | **Memento Database** |  |  |  |  |  |  |
 | 7 | **iCollect Movies** |  |  |  |  |  |  |
 | 8 | **BookBuddy: My Library Manager** |  |  |  |  |  |  |
