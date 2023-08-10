@@ -12,7 +12,7 @@
 | #    | App | Configurable items | Sharing | Smart creation | Data export | Multi-platform | Easy to use |
 | ---: | --- | :----------------: | :-----: | :------------: | :---------: | :------------: | :---------- |
 | 1 | **CLZ Movies - Movie Database** | ✅ | ❌ | 🌗 DB lookup, bar code scanning | ❌ | ✅ | ❌ |
-| 2 | **Collections: Archive it all** |  |  |  |  |  |  |
+| 2 | **Collections: Archive it all** | ❌ | ❌ | ❌ | ❌ | ❌ | 🌗 Generally simple, but requires a picture for every item, unclear. Doesn’t offer much functionality. |
 | 3 | **MyStuff2 Pro** |  |  |  |  |  |  |
 | 4 | **easyAsPieDB Database** |  |  |  |  |  |  |
 | 5 | **My Book Database & Collection** |  |  |  |  |  |  |
@@ -28,3 +28,4 @@
 | #    | App | App Store link | Web site | Notes |
 | ---: | --- | -------------- | -------- | ----- |
 | 1 | **CLZ Movies - Movie Database** | https://apps.apple.com/cz/app/clz-movies-movie-database/id314588585 | www.collectorz.com | They have databases of films, books, music, comics, and games. Maybe it’s possible to integrate. Focused on managing personal collections of physical items. |
+| 2 | **Collections: Archive it all** | https://apps.apple.com/cz/app/collections-archive-it-all/id1600656827 | https://www.nicoyuste.es/ | Very basic functionality. No state, no configuration. A catalog of pictures with text. |
