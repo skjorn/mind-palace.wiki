@@ -60,4 +60,9 @@
 * 8.3) As a user, I want to opt out at any time from behavior tracking and collection of statistics and have an option to opt in again.
 * 8.4) As the app developer, I want to see errors that happen in production to identify them without user feedback and possibly fix them.
 
-TODO: Workflows, item collection methods, integration
+# Ideas for later
+
+* Workflows (state machines)
+* Item collection methods (search, image capture, sharing…)
+* Integration with external databases, information providers
+* Categories managed by author (e.g. must see films, featured, popcorn, curated recommendations)
