@@ -15,7 +15,7 @@
 | 2 | **Collections: Archive it all** | ❌ | ❌ | ❌ | ❌ | ❌ | 🌗 Generally simple, but requires a picture for every item, unclear. Doesn’t offer much functionality. |
 | 3 | **MyStuff2 Pro** | 🌗 Predefined types of items. Can’t customize ad lib. | ❌ | 🌗 Bar code | ✅ | ❌ | ❌ |
 | 4 | **easyAsPieDB Database** | ✅ | ❌ | ❌ | ✅ | ❌ | ❌ |
-| 5 | **My Book Tracker & Reading Log** |  |  |  |  |  | ✅ |
+| 5 | **My Book Tracker & Reading Log** | ❌ | ❌ Sharing of library only with friends who need to use the same app and log in. Cannot share wishlist. | ✅ | ✅ | ✅ | ✅ |
 | 6 | **Memento Database** |  |  |  |  |  |  |
 | 7 | **iCollect Movies** |  |  |  |  |  |  |
 | 8 | **BookBuddy: My Library Manager** |  |  |  |  |  |  |
@@ -31,3 +31,4 @@
 | 2 | **Collections: Archive it all** | https://apps.apple.com/cz/app/collections-archive-it-all/id1600656827 | https://www.nicoyuste.es/ | Very basic functionality. No state, no configuration. A catalog of pictures with text. |
 | 3 | **MyStuff2 Pro** | https://apps.apple.com/cz/app/mystuff2-pro/id550892332 | https://www.maddysoft.com/mystuff/ | For keeping track of physical goods. No state. No lists per se; only a database that contains different, predefined types of items. |
 | 4 | **easyAsPieDB Database** | https://apps.apple.com/cz/app/easyaspiedb-database/id596430162 | http://www.rfcons.com/index175.html?id=175 | Different concept with files and folders. Versatile. No state. |
+| 5 | **My Book Tracker & Reading Log** | https://apps.apple.com/cz/app/my-book-tracker-reading-log/id1621520850 | https://library.leifhacks-apps.com/en/index.html | Actually has sharing, but designed differently. |
