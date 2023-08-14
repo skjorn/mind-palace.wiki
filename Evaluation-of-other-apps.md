@@ -17,7 +17,7 @@
 | 4 | **easyAsPieDB Database** | ✅ | ❌ | ❌ | ✅ | ❌ | ❌ |
 | 5 | **My Book Tracker & Reading Log** | ❌ | ❌ Sharing of library only with friends who need to use the same app and log in. Cannot share wishlist. | ✅ | ✅ | ✅ | ✅ |
 | 6 | **Memento Database** | ✅ | ❌ | 🌗 DB lookup, bar code scanning | ✅ | ✅ | ✅ |
-| 7 | **iCollect Movies** |  |  |  |  |  |  |
+| 7 | **iCollect Movies** | 🌗 Cannot create custom fields, only exclude predefined. No state. | ✅ | 🌗 Bar code, poor DB lookup | ✅ | ✅ | ✅ |
 | 8 | **BookBuddy: My Library Manager** |  |  |  |  |  |  |
 | 9 | **Collections Database** |  |  |  |  |  |  |
 | 10 | **iCollect Everything** |  |  |  |  |  |  |
@@ -33,3 +33,4 @@
 | 4 | **easyAsPieDB Database** | https://apps.apple.com/cz/app/easyaspiedb-database/id596430162 | http://www.rfcons.com/index175.html?id=175 | Different concept with files and folders. Versatile. No state. |
 | 5 | **My Book Tracker & Reading Log** | https://apps.apple.com/cz/app/my-book-tracker-reading-log/id1621520850 | https://library.leifhacks-apps.com/en/index.html | Actually has sharing, but designed differently. |
 | 6 | **Memento Database** | https://apps.apple.com/cz/app/memento-database/id1583610478 | https://mementodatabase.com/ | Pretty good. Can be used for inspiration. |
+| 7 | **iCollect Movies** | https://apps.apple.com/cz/app/icollect-movies/id476461999 | https://www.icollecteverything.com/movies/ | Decent, but no state or full-fledged field configuration. DB lookup is just awful and user is forced through it. First app to implement free list sharing via web as envisioned in Mind Palace. |
