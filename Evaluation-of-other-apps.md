@@ -20,7 +20,7 @@
 | 7 | **iCollect Movies** | 🌗 Cannot create custom fields, only exclude predefined. No state. | ✅ | 🌗 Bar code, poor DB lookup | ✅ | ✅ | ✅ |
 | 8 | **BookBuddy: My Library Manager** | 🌗 Configuring predefined fields | ❌ | ✅ No sending between app users | ✅ | ❌ | ✅ |
 | 9 | **Collections Database** | ✅ | ❌ | 🌗 Can be programmed, DB lookup for books works | ✅ | ❌ | ✅ |
-| 10 | **iCollect Everything** |  |  |  |  |  |  |
+| 10 | **iCollect Everything** | 🌗 For predefined, the fields can only be turned off. For custom, there’s limited set of field types. | ✅ | 🌗 Bar code, poor DB lookup | ✅ | ✅ | 🌗 |
 | 11 | **Airtable** |  |  |  |  |  |  |
 
 # App Info
@@ -36,3 +36,4 @@
 | 7 | **iCollect Movies** | https://apps.apple.com/cz/app/icollect-movies/id476461999 | https://www.icollecteverything.com/movies/ | Decent, but no state or full-fledged field configuration. DB lookup is just awful and user is forced through it. First app to implement free list sharing via web as envisioned in Mind Palace. |
 | 8 | **BookBuddy: My Library Manager** | https://apps.apple.com/cz/app/bookbuddy-my-library-manager/id395150347 | https://www.kimicoapps.com/bookbuddy | Quite usable, but cumbersome navigation. |
 | 9 | **Collections Database** | https://apps.apple.com/cz/app/collections-database/id1568395334 | https://collectionsdb.com/ | Flexible, nice to use, limited cell layout, limited input. |
+| 10 | **iCollect Everything** | https://apps.apple.com/cz/app/icollect-everything/id559036969 | https://www.icollecteverything.com/ | Same as iCollect Movies, with more advanced configuration options. There can be only one list of a predefined type (e.g. Movies). |
