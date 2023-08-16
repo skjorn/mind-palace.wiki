@@ -38,3 +38,9 @@
 | 9 | **Collections Database** | https://apps.apple.com/cz/app/collections-database/id1568395334 | https://collectionsdb.com/ | Flexible, nice to use, limited cell layout, limited input. |
 | 10 | **iCollect Everything** | https://apps.apple.com/cz/app/icollect-everything/id559036969 | https://www.icollecteverything.com/ | Same as iCollect Movies, with more advanced configuration options. There can be only one list of a predefined type (e.g. Movies). |
 | 11 | **Airtable** | https://apps.apple.com/cz/app/airtable/id914172636 | https://www.airtable.com/ | A relational database as an app. |
+
+# Conclusion
+
+The proposed value is not matched by any of evaluated applications in full. Those that get close are database like, rather than configurable versatile lists that can be used in a few taps, which is arguably less intuitive to the user. It forces the user to think in technical terms.
+
+Focusing on the value as proposed in one bundle makes sense and expanding later will give a competitive advantage. Intuitive UX for untrained users is especially important. The app should have look and feel of a bunch of simple to-do lists, yet feature more depth when sought for and provide a platform to maintain and share long-lived data.
