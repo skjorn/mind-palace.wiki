@@ -21,7 +21,7 @@
 | 8 | **BookBuddy: My Library Manager** | 🌗 Configuring predefined fields | ❌ | ✅ No sending between app users | ✅ | ❌ | ✅ |
 | 9 | **Collections Database** | ✅ | ❌ | 🌗 Can be programmed, DB lookup for books works | ✅ | ❌ | ✅ |
 | 10 | **iCollect Everything** | 🌗 For predefined, the fields can only be turned off. For custom, there’s limited set of field types. | ✅ | 🌗 Bar code, poor DB lookup | ✅ | ✅ | 🌗 |
-| 11 | **Airtable** |  |  |  |  |  |  |
+| 11 | **Airtable* | ✅ | 🌗 Sharing only with other app accounts | ❌ | ❌ | ✅ | 🌗 |
 
 # App Info
 
@@ -37,3 +37,4 @@
 | 8 | **BookBuddy: My Library Manager** | https://apps.apple.com/cz/app/bookbuddy-my-library-manager/id395150347 | https://www.kimicoapps.com/bookbuddy | Quite usable, but cumbersome navigation. |
 | 9 | **Collections Database** | https://apps.apple.com/cz/app/collections-database/id1568395334 | https://collectionsdb.com/ | Flexible, nice to use, limited cell layout, limited input. |
 | 10 | **iCollect Everything** | https://apps.apple.com/cz/app/icollect-everything/id559036969 | https://www.icollecteverything.com/ | Same as iCollect Movies, with more advanced configuration options. There can be only one list of a predefined type (e.g. Movies). |
+| 11 | **Airtable** | https://apps.apple.com/cz/app/airtable/id914172636 | https://www.airtable.com/ | A relational database as an app. |
