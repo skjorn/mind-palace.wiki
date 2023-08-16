@@ -21,7 +21,7 @@
 | 8 | **BookBuddy: My Library Manager** | 🌗 Configuring predefined fields | ❌ | ✅ No sending between app users | ✅ | ❌ | ✅ |
 | 9 | **Collections Database** | ✅ | ❌ | 🌗 Can be programmed, DB lookup for books works | ✅ | ❌ | ✅ |
 | 10 | **iCollect Everything** | 🌗 For predefined, the fields can only be turned off. For custom, there’s limited set of field types. | ✅ | 🌗 Bar code, poor DB lookup | ✅ | ✅ | 🌗 |
-| 11 | **Airtable* | ✅ | 🌗 Sharing only with other app accounts | ❌ | ❌ | ✅ | 🌗 |
+| 11 | **Airtable** | ✅ | 🌗 Sharing only with other app accounts | ❌ | ❌ | ✅ | 🌗 |
 
 # App Info
 
