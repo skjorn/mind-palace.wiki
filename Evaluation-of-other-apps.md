@@ -19,7 +19,7 @@
 | 6 | **Memento Database** | ✅ | ❌ | 🌗 DB lookup, bar code scanning | ✅ | ✅ | ✅ |
 | 7 | **iCollect Movies** | 🌗 Cannot create custom fields, only exclude predefined. No state. | ✅ | 🌗 Bar code, poor DB lookup | ✅ | ✅ | ✅ |
 | 8 | **BookBuddy: My Library Manager** | 🌗 Configuring predefined fields | ❌ | ✅ No sending between app users | ✅ | ❌ | ✅ |
-| 9 | **Collections Database** | ✅ | ❌ | 🌗 Can be programmed, DB lookup for books works |  |  | ✅ |
+| 9 | **Collections Database** | ✅ | ❌ | 🌗 Can be programmed, DB lookup for books works | ✅ | ❌ | ✅ |
 | 10 | **iCollect Everything** |  |  |  |  |  |  |
 | 11 | **Airtable** |  |  |  |  |  |  |
 
@@ -35,4 +35,4 @@
 | 6 | **Memento Database** | https://apps.apple.com/cz/app/memento-database/id1583610478 | https://mementodatabase.com/ | Pretty good. Can be used for inspiration. |
 | 7 | **iCollect Movies** | https://apps.apple.com/cz/app/icollect-movies/id476461999 | https://www.icollecteverything.com/movies/ | Decent, but no state or full-fledged field configuration. DB lookup is just awful and user is forced through it. First app to implement free list sharing via web as envisioned in Mind Palace. |
 | 8 | **BookBuddy: My Library Manager** | https://apps.apple.com/cz/app/bookbuddy-my-library-manager/id395150347 | https://www.kimicoapps.com/bookbuddy | Quite usable, but cumbersome navigation. |
-| 9 | **Collections Database** |  |  | Flexible, nice to use, limited cell layout, limited input. |
+| 9 | **Collections Database** | https://apps.apple.com/cz/app/collections-database/id1568395334 | https://collectionsdb.com/ | Flexible, nice to use, limited cell layout, limited input. |
