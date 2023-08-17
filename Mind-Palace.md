@@ -30,3 +30,7 @@ For now I'm focusing on:
 
 1. ☑️ Define scope of the first MVP
 1. Investigate similar apps on iOS
+1. Create and manage lists on iOS (requirement section #1)
+1. Track item state on iOS (requirement section #2)
+1. Configure lists on iOS (requirement section #3)
+1. Enable working with lists on iOS (requirement section #4)
