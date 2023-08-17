@@ -14,9 +14,13 @@ I make no expectations whatsoever on the size of the eventual user base of the a
 
 What does this app offer that's unique from other similar apps?
 
-To investigate competition...
+The app offers an intuitive, easy to use experience of managing user-defined lists of items and tracking their state over time. It supports sophisticated configuration to match custom needs and sharing a curated list with anyone using a link to a web page. While it essentially operates as a database, it doesn’t expect users to be familiar with the concept nor does it model its experience around it. The experience rather starts at simple to-do lists and deepens as the need arises.
 
-For now I'm focusing on: 
+The app is available on main mobile platforms: iOS and Android.
+
+The app will explore smart item creation, categorization, web platform, and social interactions in future iterations.
+
+In a nutshell, the app focuses on: 
 * long-lived, transparent data that can be always exported 
 * support for different platforms (at least iOS, Android, web)
 * multi-purpose lists with customizable properties, states, and workflows - not just simple on-off toggles per item
@@ -29,7 +33,7 @@ For now I'm focusing on:
 # Milestones
 
 1. ☑️ Define scope of the first MVP
-1. Investigate similar apps on iOS
+1. ☑️ Investigate similar apps on iOS
 1. Create and manage lists on iOS (requirement section #1)
 1. Track item state on iOS (requirement section #2)
 1. Configure lists on iOS (requirement section #3)
