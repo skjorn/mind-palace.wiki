@@ -37,6 +37,14 @@ TODO…
 
 ## Domain Logic
 
+Domain logic represents universal business logic that does not depend on any platform. It solves the core problem by providing an appropriate model and operations on the model. For example, for a library system, it defines a book and a reader and a loan, and then operations like borrow and return. It’s on the conceptual level and can be implemented using pen and paper, if needed. There’s no notion of network communication or database storage in the domain, just entities and processes the user can recognize, can experience directly.
+
+The domain is relevant to any component on any platform of the application — it’s the system logic. It defines the common entities and common behavior, in other words common language, for all components to use. Ideally, it should be shared and described by the same programming language, or at least compatible languages that allow 1:1 transpilation.
+
+Since domain logic is a description of (assumedly) unique problem the application solves, it will also be unique, creative work of an application developer. There’s nothing to generate, reuse, or automate there, without more specificity. The main challenge is to share the domain across components, for which much effort has been spent already worldwide. (Example approaches would be: Kotlin Multiplatform, logic on server, transpilation solutions…) However, for the purposes of the Braided Architecture, some constraints need to be made to the structure of the domain logic in order for the application logic to interact with it and provide some convenient building blocks. These constraints and assumptions are referred to as the Domain Braid further.
+
+### Domain Braid
+
 TODO…
 
 Essentially a domain model and pure reducers that output either a new state of the model or a sequence of changes to the model.
@@ -51,7 +59,7 @@ TODO: Prefabs are logic blocks. Is providing some UI along also allowed?
 
 Capabilities provide a specific functionality used by programmers as tools to implement user features. Examples: Persistence, networking, file I/O, networking through REST API, data synchronisation strategy, camera, logging, analytics, feature flags, etc.
 
-## Braids
+## Braids Summary
 
 * Domain
 * Features
