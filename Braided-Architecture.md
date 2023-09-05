@@ -59,6 +59,13 @@ The Domain shouldn’t implement any kind of data storage. Data should be passed
 
 #### Structure
 
+* Data model
+* Operations
+* Definitions
+  * Constants
+  * Template objects
+  * Traits
+
 TODO…
 
 Essentially a domain model and pure reducers that output either a new state of the model or a sequence of changes to the model.
