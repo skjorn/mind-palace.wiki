@@ -51,9 +51,13 @@ Data model, operations the user interacts with that involve model entities, univ
 
 Now, flows usually require some user input and go through a series of state changes. Simplistically, a single state change is an operation. So gathering an input, sending it to the Domain, and getting a change is a domain operation. The Domain knows only about the domain entities (from the domain data model), so any possible change is manifested by a change in domain entities. Remember, we’re still on the whiteboard, so actions like sending a network request or storing an object somewhere make no sense here; domain operations have no notions of technical chores. They’re pure logic. An example operation would be: Data from a filled out form is sent to the Domain and an order entity is created and returned. Or an impulse to move to the right is sent to the Domain (e.g. game engine) and a new location of an avatar is calculated.
 
-Hence determining questions are usually: Would an entity be understood by an experienced user? Does an entity make sense if you strip away infrastructure? Does an operation affect data based on the Domain data model? Is the operation isolated to the Domain data? Would the operation make sense on a completely different platform? Is a definition (e.g. constant, template, trait — like display order) relevant on any platform (e.g. age restriction for a feature)?
+Hence determining questions are usually: Would an entity be understood by an experienced user? Does an entity make sense if you strip away infrastructure? Does an operation affect data based on the Domain data model? Is the operation isolated to the Domain data? Would the operation make sense on a completely different platform? Is a definition (e.g. constant, template, trait) relevant on any platform (e.g. age restriction for a feature)?
 
-Answering Yes to all applicable questions indicates a good match for the Domain.
+Answering Yes to all applicable questions indicates a good match for the Domain. Otherwise it should most probably be placed with the application logic.
+
+The Domain shouldn’t implement any kind of data storage. Data should be passed to it as input, if needed. Its responsibility is to govern universal logic and describe universal data structure, a.k.a. model, not keeping track of specific data instances.
+
+#### Structure
 
 TODO…
 
