@@ -98,6 +98,8 @@ Capabilities provide a specific functionality used by programmers as tools to im
 
 ## Braids Summary
 
+Project folder structure:
+
 * Domain
 * Features
 * Prefabs
