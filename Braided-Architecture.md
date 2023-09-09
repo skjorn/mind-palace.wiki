@@ -84,7 +84,7 @@ Constants — Simple type symbolic constants like numbers or strings.
 
 Templates — Pre-defined read-only instances of complex custom types. Object constants.
 
-Traits — Pieces of logic (usually functions or methods) that calculate certain properties of data, for example, universal sorting order or a state of several linked entities.
+Traits — Pieces of logic (usually functions or methods) that determine certain properties of data, for example, universal sorting order or a state of several linked entities.
 
 ## Prefabs and Capabilities
 
