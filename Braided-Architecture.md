@@ -59,6 +59,8 @@ The Domain shouldn’t implement any kind of data storage. Data should be passed
 
 #### Structure
 
+As described above, the Domain consists at least of:
+
 * Data model
 * Operations
 * Definitions
@@ -66,9 +68,23 @@ The Domain shouldn’t implement any kind of data storage. Data should be passed
   * Template objects
   * Traits
 
-TODO…
+##### Data Model
 
-Essentially a domain model and pure reducers that output either a new state of the model or a sequence of changes to the model.
+Data model is a definition of data structures called entities, their properties, and relationships between entities. It is authored according to a project’s needs and there’s no special guidance for it related to the Domain braid. It is a one-way dependency to the application logic.
+
+##### Operations
+
+TODO
+
+##### Definitions
+
+Besides the model and operations, the Domain is likely to contain common definitions. These may be whatever makes sense to share across platforms and is general enough as not to entangle application (client) logic. Especially the following are recognized:
+
+Constants — Simple type symbolic constants like numbers or strings.
+
+Templates — Pre-defined read-only instances of complex custom types. Object constants.
+
+Traits — Pieces of logic (usually functions or methods) that calculate certain properties of data, for example, universal sorting order or a state of several linked entities.
 
 ## Prefabs and Capabilities
 
