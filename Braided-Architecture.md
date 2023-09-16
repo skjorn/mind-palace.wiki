@@ -98,7 +98,7 @@ A simple creation operation will look like:
 `(Creation Request) -> [create(Entity)]`
 
 Creation Requests can be very similar to the associated Entities, differing in just one property, for example, or can be completely different. If they are similar, it could be cumbersome to duplicate the data structure for every entity. It is up to the project to choose a suitable strategy. Possibilities: 
-- Make generated properties optional; Requests will not set them, but created Entities will have them filled in.
+- Make generated properties optional; Requests will not set them, but created Entities will have them filled in. Beware of leaking the domain logic to application logic though. It could be tempting to fill the optionals from all over the code.
 - Composition; Entities could store a copy of the Request in a nested property. 
 - Completely separate structures.
 
