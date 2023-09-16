@@ -74,6 +74,26 @@ Data model is a definition of data structures called entities, their properties,
 
 ##### Operations
 
+Operation is a pure function in concept that contains logic. It receives input and emits changes to data: `(Input) -> [Data Change]`. If you’re familiar with Redux, it’s very similar to reducers. Its result is always a sequence of instructions on how to modify the stored data entities, i.e. the state, by either creating, deleting, or updating. The result is meant to be executed at once, e.g. in a transaction. It may be tempting to split operations to smaller pieces and micromanage them by application logic, but the result always needs to be complete and meaningful on its own. For example, when creating a list, selecting the type of the list based on filled in data could be attempted to be made into an operation, but such an operation would not create a new entity. It would partially update the list entity that does not yet exist, so it would be better expressed as a trait (read below). Even conceptually, the user does not aim to just set the list type; s/he wants to create a list, which is the primary intent, the expected outcome of the operation. This is the desired level of granularity for operations.
+
+The result is designed to be processed by a single algorithm, so the output from different operations can be combined into a single stream and handled by a universal, configurable routine. Avoid making the direct output of the Domain operations reactive, unless really dictated by the domain logic. Reactive streams introduce unnecessary complications. Most of the operations will produce a single set of changes and should be as much transparent as possible. The processing application logic downstream can then leverage the reactive programming, if needed.
+
+###### Simple Operations
+
+TODO: Read, update, delete
+- Creation requests vs. new entities
+- Identifiable vs. Non-identifiable
+
+###### Selecting Entities by Operations
+
+TODO
+
+###### Distributed Logic
+
+TODO
+
+####### Fully Remote Logic
+
 TODO
 
 ##### Definitions
