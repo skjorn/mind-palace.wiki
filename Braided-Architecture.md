@@ -166,7 +166,13 @@ Delete:
 
 ###### Distributed Logic
 
-TODO
+In more complex systems, the logic of a Domain operation can be distributed across components. For example, a computation can be done on a mobile client, sent to server to evaluate and update, and then post-processed back on the client. Across components the Domain can be huge, but it isn’t necessary to describe the whole of it for every component. It’s unlikely that a single component would work with every entity and perform every operation, so it’s sensible to define only what is used and/or modularise, of course.
+
+Still, if an operation is spread over different nodes, how can we implement it in the Domain, which has no notion of nodes or network communication?
+
+We could follow different approaches. A simpler may be to split the operation to pieces performed by the component, for which we’re defining the Domain braid. The application logic then coordinates the pieces together. A more advanced could define an abstraction over distributed actors and coordinate the operation in the Domain through an interface, without actually working with capabilities like networking directly.
+
+This is outside of scope of the architecture. It’s up to the project to handle this facet of the Domain, as long as other constraints are honored.
 
 ###### Fully Remote Logic
 
