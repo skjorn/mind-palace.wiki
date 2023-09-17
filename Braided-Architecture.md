@@ -104,8 +104,47 @@ Creation Requests can be very similar to the associated Entities, differing in j
 
 **Identifiable vs. non-identifiable**
 
-TODO:
-- Identifiable vs. Non-identifiable
+Identifiable entities have a unique identifier, by which they are easy to look up. They are easy to refer to. Not all entities are identifiable though. Take a queen of hearts in two mixed decks, for example. It has a clear identity in a single deck, but combine two or more decks together and the distinction blurs. We don’t care which is which in a shuffled heap, but then it depends on how we use it.
+
+For creation, identity shouldn’t really matter. A request comes in, a new entity comes out. Consuming code knows the context and what to do with the entity. But for updates and deletions, the code needs to know which instances to modify. There needs to be a common point of reference between Domain and application.
+
+For identifiable entities, there’s no problem.
+
+A simple update would look like (single entity, bulk update, sizeable bulk update via iterator respectively):
+
+```
+(Entity) -> [update(Entity)]
+([Entity]) -> [update(Entity), …]
+(lazy [Entity]) -> lazy [update(Entity), …]
+```
+
+A simple deletion:
+
+```
+(Entity type, ID) -> [delete(Entity type, ID)]
+([(Entity type, ID)]) -> [delete(Entity type, ID), …]
+(lazy [(Entity type, ID)]) -> lazy [delete(Entity type, ID), …]
+```
+
+For entities that we can’t identify easily, we need to create a temporary Entity Reference that will be identifiable for the duration of the operation. It can be backed by an index in an array or a position in data structure or an object reference… It’s an implementation detail of the application. The important thing is the references can be compared for equality and used to look up the entities they refer to unambiguously. This way we don’t need to impose further restrictions on entities themselves — they don’t need to be identifiable and they can be value types.
+
+References capture entity type and temporary identity.
+
+A simple update would look like (single entity, bulk update, sizeable bulk update via iterator respectively):
+
+```
+(Entity Reference, New entity value) -> [update(Entity Reference, Entity)]
+([(Entity Reference, New entity value)]) -> [update(Entity Reference, Entity), …]
+(lazy [(Entity Reference, New entity value)]) -> lazy [update(Entity Reference, Entity), …]
+```
+
+A simple deletion:
+
+```
+(Entity Reference) -> [delete(Entity Reference)]
+([Entity Reference]) -> [delete(Entity Reference), …]
+(lazy [Entity Reference]) -> lazy [delete(Entity Reference), …]
+```
 
 ###### Selecting Entities by Operations
 
