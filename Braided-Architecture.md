@@ -148,7 +148,21 @@ A simple deletion:
 
 ###### Selecting Entities by Operations
 
-TODO
+Operations described so far assumed that application specifies the entities to operate on, and indeed that is usually the case. Oftentimes the logic is some kind of data transformation. However, sometimes the logic of selecting the entities can be domain-driven too. For example, an operation could be selecting all blue dots and flipping them to red. Yet the Domain has no concept of storage. It needs to specify selection and transformation logic for the application to execute, not the result output.
+
+Anatomy of such operations could look like this:
+
+Create:
+
+`() -> [create(Entity), …]`
+
+Update:
+
+`() -> [update(Entity type, Select predicate, Transformation)]`
+
+Delete:
+
+`() -> [delete(Entity type, Select predicate)]`
 
 ###### Distributed Logic
 
@@ -156,7 +170,7 @@ TODO
 
 ###### Fully Remote Logic
 
-TODO
+There are applications that do not define any domain logic on the client. Instead, they call REST API, for example, and present the output. In that case, no operations should be defined on the client, as they are fully outsourced.
 
 ##### Definitions
 
