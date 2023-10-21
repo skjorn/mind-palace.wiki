@@ -21,6 +21,7 @@ The Braided Architecture allows an application to be structured into reusable bu
 1. Implement Domain braid in the Mind Palace app.
 1. Describe the difference between Prefabs and Capabilities clearly and how they interact.
 1. Connect the Domain braid to a user feature and distill common patterns.
+  1. Define UI boundary (write basic views for the feature, define logic interface for view models, set up composable navigation — universal pattern, can be modelled cleanly, possibly supporting diagramming, can be plugged into)
 
 # Design
 
